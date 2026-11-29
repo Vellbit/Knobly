@@ -1,0 +1,20 @@
+Feature notes from v0.8.3 (legacy build/paths in this document are superseded by README.txt).
+
+KNOBLY v0.8.3 — A little twist of customization.
+Windows 10/11 · .NET 8 SDK source test build
+
+1. Exit any older Knobly via its tray menu (the X hides the window).
+2. Extract into a new folder and run START.bat. Keep v0.8.1 and earlier backups.
+3. Confirm your mappings. If they say Original action, select Scroll Down, Scroll Up and Play/Pause, or your preferred actions. Enable remapping.
+4. Click the theme swatches/name in the header to cycle Coffee, Slate, Lavender and Graphite. Click the sun/moon to toggle light/dark. Right-click the sun/moon for System, Light or Dark. Preferences are saved.
+5. Rounded action selectors open a rounded, theme-matched popup list with native keyboard navigation. Select Custom shortcut to reveal Edit. Editing a shortcut pauses remapping; re-enable afterwards.
+6. Start with Windows is opt-in: it registers the current executable in your user registry Run key. It launches to the tray at sign-in and restores the last enabled state. Manual launches still start disabled. Uncheck before deleting/moving the folder; for a newer version, check the option in the new version to replace the old path. No administrator access needed. Windows Startup Apps settings can independently disable the entry. For now, leave startup off until the build is tested and in a permanent folder.
+7. Test rotation, press, tray hide/open and Emergency OFF. X hides; tray Exit quits.
+
+Settings: %LOCALAPPDATA%\Knobly\settings-v083.json. Reads v0.8.2, v0.8.1, v0.8, v0.7 or v0.6 settings if absent. Older files are not modified.
+
+Changes: wider reference-inspired layout, corrected circular arrows and ring press icon, rounded action selectors, compact theme and appearance buttons, opt-in startup, theme-colored title bar using DWM where supported. Four palettes, theme-accent toggle and green active LED retained. No UI framework added, no polling, no firmware or driver changes. Action popups now have rounded clipping, rounded hover highlights and a themed checkmark. Tray and appearance context menus and the title bar remain Windows-managed.
+
+Limitations: global media-key remapping, not per-device. Macros are press-only. SDK required to build this test version. Actual memory/CPU and Windows startup behavior need local testing. Normal action output, shortcut parser, and injected-event filtering are retained; the dispatch branch now also starts macros. Windows compilation and visual/hardware QA have not been performed in the build environment.
+
+MACROS (optional): Select Custom macro under Press. The editor opens when no valid macro exists; otherwise click Edit. Add shortcuts, delays, or text; select a row to edit it, move it, or remove it. Save, then re-enable remapping. A macro has up to 12 steps, 0–5000 ms per delay, 30 seconds combined delay, and 300 printable characters per text step. Run once per press; additional presses during a macro are ignored. OFF, Exit, changing a mapping, or editing cancels remaining steps, not actions already sent. Macros target the currently active application, which may change during a macro. Text uses Unicode SendInput; support varies by application. Do not store passwords or sensitive text in macros (settings are plain JSON). First test with Notepad. No background timers while idle; delays only run during a macro.
