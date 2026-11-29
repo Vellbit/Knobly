@@ -24,6 +24,17 @@ I am currently learning software development and do not claim to have independen
 - Local settings; no accounts, subscriptions, telemetry or network features in the application source.
 - No PowerToys dependency, custom driver or firmware changes.
 
+## Screenshots
+
+Four carefully designed color themes, each available in Light and Dark mode.
+
+| Theme | Dark | Light |
+| --- | --- | --- |
+| Coffee | ![Coffee Dark](screenshots/coffee-dark.png) | ![Coffee Light](screenshots/coffee-light.png) |
+| Slate | ![Slate Dark](screenshots/slate-dark.png) | ![Slate Light](screenshots/slate-light.png) |
+| Lavender | ![Lavender Dark](screenshots/lavender-dark.png) | ![Lavender Light](screenshots/lavender-light.png) |
+| Graphite | ![Graphite Dark](screenshots/graphite-dark.png) | ![Graphite Light](screenshots/graphite-light.png) |
+
 ## Installation
 
 Use the Windows x64 binary archive attached to the release, once available. Extract the entire archive into a permanent folder you control and open `Knobly.exe`. The self-contained publish is designed to run without installing a separate .NET runtime or SDK. Clean-machine validation is pending for this candidate. The executable is unsigned; Windows may show a reputation warning. Verify the source and published SHA-256 checksum before running it, and do not disable Windows security protections.
