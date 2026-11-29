@@ -1,0 +1,28 @@
+# .NET build output
+bin/
+obj/
+publish/
+
+# Visual Studio and editor settings
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Compiled release files
+*.exe
+*.dll
+*.pdb
+*.zip
+
+# Local settings and logs
+settings.json
+*.log
+.env
+.env.*
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
