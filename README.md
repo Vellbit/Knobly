@@ -19,7 +19,7 @@ I am currently learning software development and do not claim to have independen
 - Customize clockwise rotation, counterclockwise rotation and knob press.
 - Choose scrolling, page navigation, media playback, volume, zoom, tab navigation or custom keyboard shortcuts.
 - Optional press-only macros with shortcuts, delays and text.
-- Four color themes: Coffee, Slate, Lavender and Graphite, with Light, Dark and System appearance.
+- Four color themes: Coffee, Slate, Lavender and Graphite, with Light and Dark appearance.
 - System-tray operation, an activity indicator, emergency OFF and optional start at Windows sign-in.
 - Local settings; no accounts, subscriptions, telemetry or network features in the application source.
 - No PowerToys dependency, custom driver or firmware changes.
