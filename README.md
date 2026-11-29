@@ -50,6 +50,18 @@ For custom shortcuts, select Custom shortcut and use Edit. For a macro, select C
 - Windows x64 only; macOS, Linux and Windows ARM64 are not currently supported targets.
 - The executable is unsigned. No installer or automatic updater is provided.
 
+## Beta Release Notice
+
+Knobly is currently in public beta (v0.9.1).
+
+The application has been successfully tested on the developer's Windows PC using an AULA F75 keyboard, passing all 10 functional tests and 6 regression tests.
+
+The standalone executable includes the required .NET runtime and is intended to run without additional software installations. However, independent testing on a clean Windows installation is still pending.
+
+Other keyboards with standard multimedia controls may be compatible but have not yet been officially tested.
+
+Feedback, compatibility reports, and bug reports are greatly appreciated. Thank you for trying Knobly!
+
 ## Performance and testing
 
 On the developer's PC, v0.9 showed 0% CPU (Task Manager's displayed idle value) and approximately 15 MB memory in the tray. These are observations from one machine, not guarantees or a benchmark of peak resource use. Ten functional QA tests passed on v0.9, and six regression tests passed on v0.9.1. See [QA.md](QA.md) for details and outstanding clean-machine validation.
